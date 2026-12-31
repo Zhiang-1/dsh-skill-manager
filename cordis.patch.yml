@@ -1,0 +1,4 @@
+# dsh bundle patch: insert the Skill Manager plugin into the profile stack.
+- insert:
+    - id: dsh-skill-manager
+      name: 'dsh-skill-manager'
